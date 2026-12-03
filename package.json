@@ -20,7 +20,7 @@
     "test:e2e:ui": "playwright test --ui"
   },
   "dependencies": {
-    "@lexical/history": "^0.53.0",
+    "@lexical/history": "^0.54.0",
     "@lexical/list": "^0.53.0",
     "@lexical/rich-text": "^0.53.0",
     "@libsql/client": "^0.18.0",
